@@ -1,4 +1,4 @@
-# 🏠 California Housing Price Prediction
+## 🏠 California Housing Price Prediction
 
 A machine learning web application that predicts **median house prices in California** using the **California Housing Dataset**.  
 The model is trained using **RandomForestRegressor**, and the user interface is built with **Streamlit**.
@@ -8,7 +8,7 @@ https://house-pricing-california.onrender.com/
 
 ---
 
-## 📌 Project Overview
+### 📌 Project Overview
 
 This project demonstrates an **end-to-end ML workflow**:
 - Exploratory Data Analysis
@@ -20,7 +20,7 @@ Users can input housing-related features and get a **real-time price prediction*
 
 ---
 
-## 🧠 Model Details
+### 🧠 Model Details
 
 - **Algorithm:** RandomForestRegressor  
 - **Dataset:** California Housing Dataset (`sklearn.datasets`)  
@@ -31,7 +31,7 @@ Users can input housing-related features and get a **real-time price prediction*
 
 ---
 
-## 🖥️ Tech Stack
+### 🖥️ Tech Stack
 
 - Python
 - scikit-learn
@@ -41,7 +41,7 @@ Users can input housing-related features and get a **real-time price prediction*
 
 ---
 
-## 🚀 How to Run Locally
+### 🚀 How to Run Locally
 
 ```bash
 git clone <repo-url>
@@ -52,7 +52,7 @@ streamlit run app.py
 
 ---
 
-## 📊 Features Used
+### 📊 Features Used
 
 - Median Income  
 - House Age  
@@ -65,14 +65,14 @@ streamlit run app.py
 
 ---
 
-## 🎯 Output
+### 🎯 Output
 
 - Predicts **median house value**
 - Interactive UI for quick experimentation
 
 ---
 
-## ⚠️ Notes / Limitations
+### ⚠️ Notes / Limitations
 
 - Model is trained on historical data (not real-time prices)
 - No extensive hyperparameter tuning (baseline Random Forest)
